@@ -1,0 +1,2 @@
+source C:/ESP/blink/build/gdbinit/symbols
+source C:/ESP/blink/build/gdbinit/connect
